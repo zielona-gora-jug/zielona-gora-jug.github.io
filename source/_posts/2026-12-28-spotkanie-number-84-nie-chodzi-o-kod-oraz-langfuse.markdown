@@ -6,7 +6,7 @@ comments: true
 categories: 
 ---
 
-Noworoczne postanowienia programisty? Udział <b>14 stycznia 2027</b> roku w spotkaniu Zielona Góra JUG (<b> Piekrania Cichej Kobiety, Fabryczna 13, godz. 19:00</b>)! Na scenie pojawią się <b>Michał Ostruszka</b> i <b>Sebastian Rabiej</b>, którzy zabiorą nas w świat bez języków programowania, ale za to z Langfuse.
+Noworoczne postanowienia programisty? Udział <b>14 stycznia 2027</b> roku w spotkaniu Zielona Góra JUG (<b>Piekarnia Cichej Kobiety, Fabryczna 13, godz. 19:00</b>)! Na scenie pojawią się <b>Michał Ostruszka</b> i <b>Sebastian Rabiej</b>, którzy zabiorą nas w świat bez języków programowania, ale za to z Langfuse.
 
 Tematy brzmią:
 
