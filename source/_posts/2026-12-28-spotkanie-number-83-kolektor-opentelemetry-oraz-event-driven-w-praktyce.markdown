@@ -15,11 +15,11 @@ Na "dzień dobry" zaprezentuje się nam dwóch prelegentów, z których jeden b�
 	<li><b>Marek Wilniewiec</b> (po raz pierwszy na scenie) - <i>Event-Driven w praktyce: Od prostego brokera po produkcyjne pułapki</i>.
 </ul>
 
-Abstrakty poniżej.
+Abstrakty poniżej. Zapisy na <a href ="https://www.meetup.com/zielona-gora-jug/events/316964392/" target="_blank">Meetup</a>.
 
 Naszym sponsorem jest <a href="" target="_blank">Elastic</a>, firma Search AI, pomaga każdemu znaleźć potrzebne odpowiedzi w czasie rzeczywistym, wykorzystując wszystkie dane i na dużą skalę. Rozwiązania Elastic w zakresie wyszukiwania, obserwowalności, bezpieczeństwa i generatywnej sztucznej inteligencji są zbudowane na platformie Elastic Search AI, łącząc precyzję wyszukiwania ze sztuczną inteligencją.
 
-[{% img center /images/elastic-logo.png Elastic %}](6https://www.elastic.co/)
+[{% img center /images/elastic-logo.png Elastic %}](https://www.elastic.co/)
 
 <!-- more -->
 

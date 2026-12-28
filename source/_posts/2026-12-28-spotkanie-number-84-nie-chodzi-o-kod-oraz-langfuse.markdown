@@ -17,7 +17,7 @@ Tematy brzmią:
 
 Styczniowe spotkanie nie mogłoby się odbyć w takiej formie bez wsparcia naszego partnera. Sponsorem pierwszego meetupu w 2027 roku jest <a href="https://virtuslab.com/" target="_blank"><b>VirtusLab</b></a>, który pomaga organizacjom inżynieryjnym działać z prędkością AI, łącząc głęboką wiedzę w obszarach produktywności deweloperskiej, wytwarzania oprogramowania w modelu AI-native, Data & AI, Scala & JVM oraz modernizacji systemów krytycznych. Są to twórcy Visdom – platformy SDLC opartej na AI, zaprojektowanej z myślą o transformacji procesu dostarczania oprogramowania w skali enterprise. Z ponad 15-letnim doświadczeniem i zespołem liczącym przeszło 500 inżynierów w Europie i Ameryce Północnej budują oraz usprawniają środowiska stojące za wysoce wydajnymi organizacjami inżynieryjnymi. Od agentów AI aż po produkcję. Dbają o to, by oprogramowanie faktycznie trafiało do użytkowników.
 
-Serdecznie zaparaszamy!
+Serdecznie zaparaszamy! Zapisy na <a href ="https://www.meetup.com/zielona-gora-jug/events/317764366/" target="_blank">Meetup</a>.
 
 [{% img center /images/VirtusLab.png VirtusLab %}](https://virtuslab.com/)
 
