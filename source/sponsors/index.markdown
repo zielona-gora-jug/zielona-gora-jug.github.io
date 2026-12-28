@@ -34,4 +34,5 @@ footer: true
 <div><a href="https://www.rewe-digital.com/en/locations/zielona-gora" target="_blank">{% img /images/rewe-digital-logo.png REWE digital %}</a></div>	
 <div><a href="https://rublon.com/pl/" target="_blank">{% img /images/rublon-logo.png Rublon %}</a></div>
 <div><a href="https://www.xtb.com" target="_blank">{% img /images/xtb.png XTB %}</a></div>
+<div><a href="https://virtuslab.com/" target="_blank">{% img /images/VirtusLab.png VirtusLab %}</a></div>
 </div>
