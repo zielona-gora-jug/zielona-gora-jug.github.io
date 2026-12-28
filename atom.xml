@@ -4,7 +4,7 @@
   <title><![CDATA[Zielona Góra JUG]]></title>
   <link href="http://zielona-gora-jug.github.io/atom.xml" rel="self"/>
   <link href="http://zielona-gora-jug.github.io/"/>
-  <updated>2026-04-26T09:47:19+02:00</updated>
+  <updated>2026-12-28T17:19:33+01:00</updated>
   <id>http://zielona-gora-jug.github.io/</id>
   <author>
     <name><![CDATA[Zielona Góra JUG]]></name>
@@ -12,6 +12,91 @@
   </author>
   <generator uri="http://octopress.org/">Octopress</generator>
 
+  
+  <entry>
+    <title type="html"><![CDATA[Spotkanie #84 - Nie chodzi o kod oraz Langfuse]]></title>
+    <link href="http://zielona-gora-jug.github.io/blog/2026/12/28/spotkanie-number-84-nie-chodzi-o-kod-oraz-langfuse/"/>
+    <updated>2026-12-28T16:35:55+01:00</updated>
+    <id>http://zielona-gora-jug.github.io/blog/2026/12/28/spotkanie-number-84-nie-chodzi-o-kod-oraz-langfuse</id>
+    <content type="html"><![CDATA[<p>Noworoczne postanowienia programisty? Udział <b>14 stycznia 2027</b> roku w spotkaniu Zielona Góra JUG (<b> Piekrania Cichej Kobiety, Fabryczna 13, godz. 19:00</b>)! Na scenie pojawią się <b>Michał Ostruszka</b> i <b>Sebastian Rabiej</b>, którzy zabiorą nas w świat bez języków programowania, ale za to z Langfuse.</p>
+
+<p>Tematy brzmią:</p>
+
+<ul>
+<li><b>Michał Ostruszka</b> - <i>Nigdy nie chodziło o kod, przepraszam</i>.
+<li><b>Sebastian Rabiej</b> - <i>Obserwowalność aplikacji LLM z Langfuse: od promptów do produkcji</i>.
+</ul>
+
+
+<p>Styczniowe spotkanie nie mogłoby się odbyć w takiej formie bez wsparcia naszego partnera. Sponsorem pierwszego meetupu w 2027 roku jest <a href="https://virtuslab.com/" target="_blank"><b>VirtusLab</b></a>, który pomaga organizacjom inżynieryjnym działać z prędkością AI, łącząc głęboką wiedzę w obszarach produktywności deweloperskiej, wytwarzania oprogramowania w modelu AI-native, Data &amp; AI, Scala &amp; JVM oraz modernizacji systemów krytycznych. Są to twórcy Visdom – platformy SDLC opartej na AI, zaprojektowanej z myślą o transformacji procesu dostarczania oprogramowania w skali enterprise. Z ponad 15-letnim doświadczeniem i zespołem liczącym przeszło 500 inżynierów w Europie i Ameryce Północnej budują oraz usprawniają środowiska stojące za wysoce wydajnymi organizacjami inżynieryjnymi. Od agentów AI aż po produkcję. Dbają o to, by oprogramowanie faktycznie trafiało do użytkowników.</p>
+
+<p>Serdecznie zaparaszamy!</p>
+
+<p><a href="https://virtuslab.com/"><img class="center" src="http://zielona-gora-jug.github.io/images/VirtusLab.png" title="VirtusLab" ></a></p>
+
+<!-- more-->
+
+
+<p><b>Prezentacja Michała:</b>
+<i>Przez lata budowaliśmy nasze kariery na programowaniu. Językach, frameworkach, certyfikatach, stylach i podejściach do pisania kodu (Clean Code itp.). Naszą przewagą było to, że potrafiliśmy „rozmawiać z komputerami”. Ale biznes nigdy nie przejmował się kodem. Chciał nowych funkcji, naprawionych błędów, szybkich wdrożeń. Kodowanie było zawsze koniecznym, wolnym i kosztownym etapem na drodze do tego celu. Teraz, gdy samo kodowanie (czyli wklepywanie kodu) jest rozwiązane dzięki AI, co zostaje? Gdzie jest nasze miejsce w tym procesie, jakie umiejętności musimy mieć, żeby nadal wywierać pozytywny wpływ na biznes? Czy to właśnie moment, w którym słowo „inżynier” w „inżynier oprogramowania” zaczyna naprawdę nabierać sensu? Przyjrzyjmy się temu, co moim zdaniem działa, umiejętnościom – zarówno starym, jak i nowym – podejściu do fundamentów naszego rzemiosła, zmianom w sposobie myślenia oraz pułapkom, w które możemy wpaść, jeśli ich nie zauważymy.</i></p>
+
+<p><b>Michał o sobie:</b> Doświadczony inżynier oprogramowania z krwi i kości, architekt i lider zespołów z niemal 20-letnim stażem w IT, budujący i utrzymujący produkcyjne systemy wysokiej skali w różnych domenach biznesowych wraz ze zdalnymi zespołami. Choć moje główne środowiska i języki to JVM/Scala oraz Node.js/TypeScript, wierzę, że kluczem do sukcesu są fundamenty, zasady i sprawdzone podejścia w połączeniu z doświadczeniem oraz właściwym nastawieniem do rozwiązywania realnych problemów biznesowych. Dogłębne poznanie problemu, rozpisanie go na mniejsze części i podejmowanie trafnych decyzji architektonicznych to to, co wciąż trzyma mnie w grze.</p>
+
+<p><b>Prezentacja Sebastiana:</b>
+<i>Żyjemy w czasach, gdy wiele firm próbuje „dokleić” LLM do swoich produktów. To zmienia sposób, w jaki budujemy oprogramowanie. Modele LLM są losowe, niestabilne, trudne do przetestowania i trudno upewnić się, że wszystko działa jak należy. Ale musimy odnaleźć się w tym świecie, dlatego podczas tej prezentacji pokażę, jak w prosty sposób zbudować aplikację z funkcjami opartymi na LLM, korzystając z LangChain4j. Opowiem też, czym jest Langfuse i jak może pomóc odnaleźć się w chaosie zwanym AI.</i></p>
+
+<p><b>O Sebastianie:</b> Odkąd pamiętam, fascynowały mnie języki programowania i wszystko, co z nimi związane. Tworzenie czegoś z „niczego” jest na tyle ekscytujące, że postanowiłem związać z tym swoją karierę. Jako programista pracuję od ponad 10 lat. Wciąż szukam odpowiedzi na pytanie, „co to znaczy być profesjonalistą”. Odpowiedzi tej szukam razem z SoftwareMill, firmą, z którą obecnie współpracuję zdalnie. Jestem entuzjastą czystego kodu, rzemiosła programistycznego (software craftsmanship) oraz zwinnych metodyk. Były lider Wrocław JUG.</p>
+]]></content>
+  </entry>
+  
+  <entry>
+    <title type="html"><![CDATA[Spotkanie #83 - Kolektor OpenTelemetry oraz Event-driven w praktyce]]></title>
+    <link href="http://zielona-gora-jug.github.io/blog/2026/12/28/spotkanie-number-83-kolektor-opentelemetry-oraz-event-driven-w-praktyce/"/>
+    <updated>2026-12-28T16:22:03+01:00</updated>
+    <id>http://zielona-gora-jug.github.io/blog/2026/12/28/spotkanie-number-83-kolektor-opentelemetry-oraz-event-driven-w-praktyce</id>
+    <content type="html"><![CDATA[<p>Startujemy z nowym sezonem JUG! Kontynuujemy zeszłoroczny zwyczaj spotykania się w Piekarni Cichej Kobiety (ul. Fabryczna 13) o godzinie 19:00 we czwartki. Tym razem będzie to <b>29 października</b>.</p>
+
+<p>Na &ldquo;dzień dobry&rdquo; zaprezentuje się nam dwóch prelegentów, z których jeden będzie debiutantem:</p>
+
+<ul>
+    <li><b>Marcin Stożek</b> - <i>From Edge to Gateway: architektura wdrożenia kolektora OpenTelemetry</i>.
+    <li><b>Marek Wilniewiec</b> (po raz pierwszy na scenie) - <i>Event-Driven w praktyce: Od prostego brokera po produkcyjne pułapki</i>.
+</ul>
+
+
+<p>Abstrakty poniżej.</p>
+
+<p>Naszym sponsorem jest <a href="" target="_blank">Elastic</a>, firma Search AI, pomaga każdemu znaleźć potrzebne odpowiedzi w czasie rzeczywistym, wykorzystując wszystkie dane i na dużą skalę. Rozwiązania Elastic w zakresie wyszukiwania, obserwowalności, bezpieczeństwa i generatywnej sztucznej inteligencji są zbudowane na platformie Elastic Search AI, łącząc precyzję wyszukiwania ze sztuczną inteligencją.</p>
+
+<p><a href="6https://www.elastic.co/"><img class="center" src="http://zielona-gora-jug.github.io/images/elastic-logo.png" title="Elastic" ></a></p>
+
+<!-- more -->
+
+
+<p><b>Prezentacja Marcina:</b>
+<i>W miarę jak adopcja OpenTelemetry rośnie, Kolektor staje się kręgosłupem Twojej obserwowalności – jednak jego efektywne wdrożenie wymaga wiedzy o tym, co i gdzie uruchomić. Omówimy pełny cykl życia floty kolektorów: od demistyfikacji binariów (wersje standardowe, EDOT oraz niestandardowe kompilacje OCB), przez odwzorowanie topologii wdrażania – od agentów brzegowych (edge agents) po scentralizowane bramy (gateways) – aż po radzenie sobie z zarządzaniem flotą na dużą skalę: od konfiguracji statycznych po dynamiczną orkiestrację za pomocą OpAMP</i></p>
+
+<p><b>Marcin o sobie:</b> Za dnia pomagam zbierać dane do Elastica, po nocach pomagam przy tworzeniu OpenTelemetry. Wierny fan pracy zdalnej. Programowanie zaczynałem od zeszytu w kratkę, w którym w drugiej klasie podstawówki na piechotę wyliczałem bajty potrzebne do wyświetlenia obrazka na C64.
+Od tego czasu brałem udział w wielu projektach z różnych dziedzin, od bezpieczeństwa w kolejkach MQ po Hadoopa, od monolitu do mikroserwisów poprzez Dockera i Kubernetes - zawsze gdzieś wokół infrastruktury.
+Kolekcjonuję stanowiska, pracowałem jako tester, developer, administrator, menadżer zespołu - aktualnie jako menadżer produktu.
+Szerzę zarazę automatyzacji, GNU/Linuksa oraz Vima. Niekoniecznie w tej kolejności.</p>
+
+<p><b>Agenda prezentacji Marka:</b></p>
+
+<ol>
+<li>Kiedy async zamiast HTTP? – zalety, zastosowania i kompromisy.
+<li>Dual write i transakcje rozproszone – na czym polega problem, kiedy potrzebujemy Sagi, a kiedy nie?
+<li>Outbox Pattern – jak niezawodnie publikować wiadomości?
+<li>Wybór narzędzi – pg-boss, RabbitMQ czy Kafka?
+<li>At-least-once delivery i idempotencja – co zrobić z duplikatami i eventual consistency?
+<li>Kolejność wiadomości – partitioning keys, wielu konsumentów i pułapki orderingu.
+<li>Failures & retries – ponowienia, poison messages, dead letter queues i ich wpływ na kolejność.
+</ol>
+
+
+<p><b>O Marku:</b> Hands-on Fullstack Tech Lead w BIOT sp. z o.o., z ponad 15-letnim doświadczeniem w tworzeniu oprogramowania. Na co dzień projektuje i rozwija systemy rozproszone oraz architekturę platformy Smart City, wykorzystywanej w setkach miast w Europie i na świecie. Specjalizuje się w Node.js, mikroserwisach i architekturze Event-Driven, ze szczególnym naciskiem na niezawodność i skalowalność systemów produkcyjnych.</p>
+]]></content>
+  </entry>
   
   <entry>
     <title type="html"><![CDATA[Spotkanie #82 - Agenty i Event Storming]]></title>
@@ -112,7 +197,7 @@ We’re a team of experts who love what we do - creating innovative solutions th
 We work in dynamic, interdisciplinary teams where every voice is heard and valued. We embrace cutting-edge technologies to fuel our creativity and innovation, ensuring that collaboration is at the heart of everything we do. Whether you’re writing code, designing features, or solving problems, you’ll have the chance to see your ideas come to life and make a difference.
 We Make Money Work - Together!</p>
 
-<p>Explore our current opportunities → <a href="https://www.xtb.com/pl/kariera?utm_source=Presentation&utm_medium=QR+code&utm_campaign=EB" target="_blank">XTB Careers</a></p>
+<p>Explore our current opportunities → <a href="https://www.xtb.com/pl/kariera?utm_source=Presentation&amp;utm_medium=QR+code&amp;utm_campaign=EB" target="_blank">XTB Careers</a></p>
 ]]></content>
   </entry>
   
@@ -543,55 +628,6 @@ Check out the agenda and register: <a href="http://bit.ly/cloudbuilderstech">htt
 <p>Więcej informacji znajdziecie na 👉 <a href="https://jdd.org.pl">https://jdd.org.pl</a> 🚀</p>
 
 <p><a href="http://jdd.org.pl/"><img class="center" src="http://zielona-gora-jug.github.io/images/jdd2023.jpg"></a></p>
-]]></content>
-  </entry>
-  
-  <entry>
-    <title type="html"><![CDATA[Zamknięcie sezonu - bazy grafowe]]></title>
-    <link href="http://zielona-gora-jug.github.io/blog/2023/06/15/zamkniecie-sezonu-bazy-grafowe/"/>
-    <updated>2023-06-15T19:20:21+02:00</updated>
-    <id>http://zielona-gora-jug.github.io/blog/2023/06/15/zamkniecie-sezonu-bazy-grafowe</id>
-    <content type="html"><![CDATA[<p>Ostatnie spotkanie sezonu 2022/23 zaczynamy w wakacyjnej atmosferze 28 czerwca o godz. 19:00 w klubie WySPa. W programie pogaduchy, networking oraz - przede wszystkim - prezentacja. Sponsorem naszego spotkania jest po raz drugi w tym roku <a href="https://dtpoland.com/" target="_blank">DTP</a>.</p>
-
-<p>Temat prezentacji to <b>&ldquo;Bazy grafowe. Wiedza skondensowana&rdquo;</b>. Wystąpią dwaj pracownicy sponsora - <b>Tomasz Łączkowski</b> i <b>Paweł Nowak</b>. Dowiecie się po co w ogóle brnąć w kolejny rodzaj baz danych po relacyjnych i dokumentowych. Poznacie podstawowe terminy oraz uzasadnione przypadki użycia. Przyjrzymy się też dostępnym na rynku opcjom: od samych systemów po języki zapytań. Otrzemy się nawet o tak ostatnio modne sprawy związane z pisaniem tekstów przez AI. Serdecznie zapraszamy. Warto zarejestrować się na <a href ="https://www.meetup.com/zielona-gora-jug/events/294186127/" target="_blank">Meetup</a>!</p>
-
-<p><a href="https://dtpoland.com/"><img class="center" src="http://zielona-gora-jug.github.io/images/dtp.png" width="450" height="450" title="DTPoland" ></a></p>
-
-<p><b>O sponsorze</b>: DTP, Digital Technology Poland tworzy innowacyjny software i hardware w obszarze Industry 4.0. Firma rozwija aplikacje chmurowe wspomagające projektowanie, montaż i eksploatację infrastruktury produkcyjnej dla przemysłu. Dostarcza także rozwiązania IoT wykorzystując AI oraz Big Data. Dodatkowo, w ramach zespołu R&amp;D realizuje projekty od pomysłu do finalnego produktu przy użyciu know-how z obszarów takich jak robotyka, automatyka i elektronika.</p>
-
-<!-- more -->
-
-
-<p>Spółka jest częścią niemieckiej Friedhelm Loh Group mającej na pokładzie niemal 12 tysięcy pracowników w 100 oddziałach na całym świecie. DTP ściśle współpracuje ze spółkami w macierzystej grupie (m.in. Rittal, EPLAN i German Edge Cloud) oraz z jej wieloletnimi klientami.</p>
-
-<p>Samo DTP zatrudnia w Zielonej Górze, Cieszynie i Poznaniu już niemal 300 ekspertów. W tym roku świętuje 10 lat na rynku nowoczesnych technologii.</p>
-
-<p>Więcej o firmie znajdziecie na: <a href ="https://dtpoland.com" target="_blank">dtpoland.com<a>.</p>
-]]></content>
-  </entry>
-  
-  <entry>
-    <title type="html"><![CDATA[Spotkanie majowe - Project Valhalla]]></title>
-    <link href="http://zielona-gora-jug.github.io/blog/2023/05/15/spotkanie-majowe-project-valhalla/"/>
-    <updated>2023-05-15T19:24:50+02:00</updated>
-    <id>http://zielona-gora-jug.github.io/blog/2023/05/15/spotkanie-majowe-project-valhalla</id>
-    <content type="html"><![CDATA[<p>Zapraszamy na spotkanie majowe! Wyjątkowo odbędzie się ono w przedostatnią środę miesiąca.
-Startujemy o godz. 19:00, 24 maja, w klubie WySPa przy ul. Wojska Polskiego 69. Zapisujcie się na <a href="https://www.meetup.com/zielona-gora-jug/events/293494261/" target="_blank">Meetup</a>!.</p>
-
-<p>Zapraszamy na spotkanie majowe! Wyjątkowo odbędzie się ono w przedostatnią środę miesiąca.</p>
-
-<p>Tym razem nasz prelegent, <b>Arkadiusz Sokołowski</b>, przyjedzie aż z Krakowa. Tematem prezentacji będzie Project Valhalla. Sponsorem dnia jest <a href="https://allegro.pl/" target="_blank"><b>Allegro</b></a>, czyli najpopularniejsza platforma zakupowa w Polsce i jedna z największych firm e-commerce w Europie. Serdecznie zapraszamy!</p>
-
-<p><a href="https://allegro.pl/"><img class="center" src="http://zielona-gora-jug.github.io/images/allegro.png" width="450" height="300"></a></p>
-
-<p><b>Project Valhalla - Codes like a class, behaves like an int</b></p>
-
-<p>Java jest z nami już od ponad 25 lat. Niektórzy twierdzą, że jest już nieco przestarzała. Tymczasem Java znacząco zmieniła się przez te lata, a w niedalekiej przyszłości pojawi się jeszcze więcej modyfikacji i unowocześnień! W trakcie prezentacji porozmawiamy o jednej z największych i najważniejszych nadchodzących funkcjonalności.
-Jednym z najbardziej istotnych problemów Javy jest zarządzanie pamięcią. Mamy “lekkie” typy proste, oraz “ciężkie” klasy i obiekty. Programiści mogą używać typów prostych, ale nie mogą tworzyć swoich. Z drugiej strony, programowanie generyczne jest możliwe w świecie klas, ale już nie typów prostych. Projekt Valhalla próbuje rozwiązać ten problem.</p>
-
-<p>W jaki sposób? Co to właściwie znaczy dla programistów? Co to może znaczyć dla frameworków, takich jak Spring czy Junit? Co się zmieni “pod maską”? W trakcie prezentacji poruszymy wszystkie te zagadnienia!</p>
-
-<p><b>O prelegencie:</b> Ponad 20 lat praktycznego doświadczenia z Javą i innymi językami JMV-owymi. Lubię rozwiązywać problemy, nie kodować. Aktualnie pracuję jako Senior Engineering Manager w Allegro oraz wykładam Javę na Uniwersytecie Jagiellońskim.</p>
 ]]></content>
   </entry>
   

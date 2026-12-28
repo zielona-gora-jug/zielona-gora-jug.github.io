@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<!--[if IEMobile 7 ]><html class="no-js iem7"><![endif]-->
+<!--[if lt IE 9]><html class="no-js lte-ie8"><![endif]-->
+<!--[if (gt IE 8)|(gt IEMobile 7)|!(IEMobile)|!(IE)]><!--><html class="no-js" lang="en"><!--<![endif]-->
+<head>
+  <meta charset="utf-8">
+  <title>Spotkanie #83 - Kolektor OpenTelemetry oraz Event-driven w praktyce - Zielona Góra JUG</title>
+  <meta name="author" content="Zielona Góra JUG">
+
+  
+  <meta name="description" content="Startujemy z nowym sezonem JUG! Kontynuujemy zeszłoroczny zwyczaj spotykania się w Piekarni Cichej Kobiety (ul. Fabryczna 13) o godzinie 19:00 we &hellip;">
+  
+
+  <!-- http://t.co/dKP3o1e -->
+  <meta name="HandheldFriendly" content="True">
+  <meta name="MobileOptimized" content="320">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  
+  <link rel="canonical" href="http://zielona-gora-jug.github.io/blog/2026/12/28/spotkanie-number-83-kolektor-opentelemetry-oraz-event-driven-w-praktyce">
+  <link href="/favicon.png" rel="icon">
+  <link href="/stylesheets/screen.css" media="screen, projection" rel="stylesheet" type="text/css">
+  <link href="/atom.xml" rel="alternate" title="Zielona Góra JUG" type="application/atom+xml">
+  <script src="/javascripts/modernizr-2.0.js"></script>
+  <script src="//ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>
+  <script>!window.jQuery && document.write(unescape('%3Cscript src="./javascripts/libs/jquery.min.js"%3E%3C/script%3E'))</script>
+  <script src="/javascripts/octopress.js" type="text/javascript"></script>
+  <!--Fonts from Google"s Web font directory at http://google.com/webfonts -->
+
+<link href="//fonts.googleapis.com/css?family=PT+Serif:regular,italic,bold,bolditalic" rel="stylesheet" type="text/css">
+<link href="//fonts.googleapis.com/css?family=PT+Sans:regular,italic,bold,bolditalic" rel="stylesheet" type="text/css">
+
+
+  
+  <script type="text/javascript">
+    var _gaq = _gaq || [];
+    _gaq.push(['_setAccount', 'UA-61988132-1']);
+    //_gaq.push(['_setDomainName','github.io']);
+    _gaq.push(['_trackPageview']);
+
+    (function() {
+      var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+      ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+      var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+    })();
+  </script>
+
+
+</head>
+
+<body   >
+  <header role="banner"><hgroup>
+	<h1 class="header">
+  		<a class="logo" href="/"></a>
+  		<div class="title">Zielona Góra JUG</div>
+  	</h1>
+</hgroup>
+
+
+</header>
+  <nav role="navigation"><ul class="subscription" data-subscription="rss">
+  <li><a href="/atom.xml" rel="subscribe-rss" title="subscribe via RSS">RSS</a></li>
+  
+</ul>
+  
+<form action="http://www.google.com/search" method="get">
+  <fieldset role="search">
+    <input type="hidden" name="q" value="site:zielona-gora-jug.github.io" />
+    <input class="search" type="text" name="q" results="0" placeholder="Szukaj"/>
+  </fieldset>
+</form>
+  
+<ul class="main-navigation">
+  <li><a href="/">Blog</a></li>
+  <li><a href="/blog/archives">Archiwum</a></li>
+  <li><a href="http://jug.zgora.pl/forum" target="_blank">Grupa dyskusyjna</a></li>
+  <li><a href="http://jug.zgora.pl/meetup" target="_blank">Meetup</a></li>
+  <li><a href="https://github.com/zielona-gora-jug" target="_blank">GitHub</a></li>
+  <li><a href="/sponsors/">Sponsorzy</a></li>
+  <li><a href="/leaders/">Kontakt</a></li>
+</ul>
+
+</nav>
+  <div id="main">
+    <div id="content">
+      <div>
+<article class="hentry" role="article">
+  
+  <header>
+    
+      <h1 class="entry-title">Spotkanie #83 - Kolektor OpenTelemetry oraz Event-driven w praktyce</h1>
+    
+    
+      <p class="meta">
+        
+
+
+
+
+
+
+
+
+  
+
+
+<time datetime="2026-12-28T16:22:03+01:00" pubdate data-updated="true">Dec 28<sup>th</sup>, 2026</time>
+        
+           | <a href="#disqus_thread"
+             data-disqus-identifier="http://zielona-gora-jug.github.io">Komentarze</a>
+        
+      </p>
+    
+  </header>
+
+
+<div class="entry-content"><p>Startujemy z nowym sezonem JUG! Kontynuujemy zeszłoroczny zwyczaj spotykania się w Piekarni Cichej Kobiety (ul. Fabryczna 13) o godzinie 19:00 we czwartki. Tym razem będzie to <b>29 października</b>.</p>
+
+<p>Na &ldquo;dzień dobry&rdquo; zaprezentuje się nam dwóch prelegentów, z których jeden będzie debiutantem:</p>
+
+<ul>
+    <li><b>Marcin Stożek</b> - <i>From Edge to Gateway: architektura wdrożenia kolektora OpenTelemetry</i>.
+    <li><b>Marek Wilniewiec</b> (po raz pierwszy na scenie) - <i>Event-Driven w praktyce: Od prostego brokera po produkcyjne pułapki</i>.
+</ul>
+
+
+<p>Abstrakty poniżej.</p>
+
+<p>Naszym sponsorem jest <a href="" target="_blank">Elastic</a>, firma Search AI, pomaga każdemu znaleźć potrzebne odpowiedzi w czasie rzeczywistym, wykorzystując wszystkie dane i na dużą skalę. Rozwiązania Elastic w zakresie wyszukiwania, obserwowalności, bezpieczeństwa i generatywnej sztucznej inteligencji są zbudowane na platformie Elastic Search AI, łącząc precyzję wyszukiwania ze sztuczną inteligencją.</p>
+
+<p><a href="6https://www.elastic.co/"><img class="center" src="/images/elastic-logo.png" title="Elastic" ></a></p>
+
+<!-- more -->
+
+
+<p><b>Prezentacja Marcina:</b>
+<i>W miarę jak adopcja OpenTelemetry rośnie, Kolektor staje się kręgosłupem Twojej obserwowalności – jednak jego efektywne wdrożenie wymaga wiedzy o tym, co i gdzie uruchomić. Omówimy pełny cykl życia floty kolektorów: od demistyfikacji binariów (wersje standardowe, EDOT oraz niestandardowe kompilacje OCB), przez odwzorowanie topologii wdrażania – od agentów brzegowych (edge agents) po scentralizowane bramy (gateways) – aż po radzenie sobie z zarządzaniem flotą na dużą skalę: od konfiguracji statycznych po dynamiczną orkiestrację za pomocą OpAMP</i></p>
+
+<p><b>Marcin o sobie:</b> Za dnia pomagam zbierać dane do Elastica, po nocach pomagam przy tworzeniu OpenTelemetry. Wierny fan pracy zdalnej. Programowanie zaczynałem od zeszytu w kratkę, w którym w drugiej klasie podstawówki na piechotę wyliczałem bajty potrzebne do wyświetlenia obrazka na C64.
+Od tego czasu brałem udział w wielu projektach z różnych dziedzin, od bezpieczeństwa w kolejkach MQ po Hadoopa, od monolitu do mikroserwisów poprzez Dockera i Kubernetes - zawsze gdzieś wokół infrastruktury.
+Kolekcjonuję stanowiska, pracowałem jako tester, developer, administrator, menadżer zespołu - aktualnie jako menadżer produktu.
+Szerzę zarazę automatyzacji, GNU/Linuksa oraz Vima. Niekoniecznie w tej kolejności.</p>
+
+<p><b>Agenda prezentacji Marka:</b></p>
+
+<ol>
+<li>Kiedy async zamiast HTTP? – zalety, zastosowania i kompromisy.
+<li>Dual write i transakcje rozproszone – na czym polega problem, kiedy potrzebujemy Sagi, a kiedy nie?
+<li>Outbox Pattern – jak niezawodnie publikować wiadomości?
+<li>Wybór narzędzi – pg-boss, RabbitMQ czy Kafka?
+<li>At-least-once delivery i idempotencja – co zrobić z duplikatami i eventual consistency?
+<li>Kolejność wiadomości – partitioning keys, wielu konsumentów i pułapki orderingu.
+<li>Failures & retries – ponowienia, poison messages, dead letter queues i ich wpływ na kolejność.
+</ol>
+
+
+<p><b>O Marku:</b> Hands-on Fullstack Tech Lead w BIOT sp. z o.o., z ponad 15-letnim doświadczeniem w tworzeniu oprogramowania. Na co dzień projektuje i rozwija systemy rozproszone oraz architekturę platformy Smart City, wykorzystywanej w setkach miast w Europie i na świecie. Specjalizuje się w Node.js, mikroserwisach i architekturze Event-Driven, ze szczególnym naciskiem na niezawodność i skalowalność systemów produkcyjnych.</p>
+</div>
+
+
+  <footer>
+    <p class="meta">
+      
+  
+
+<span class="byline author vcard">Autor: <span class="fn">Zielona Góra JUG</span></span>
+
+      
+
+
+
+
+
+
+
+
+  
+
+
+<time datetime="2026-12-28T16:22:03+01:00" pubdate data-updated="true">Dec 28<sup>th</sup>, 2026</time>
+      
+
+
+    </p>
+    
+      <div class="sharing">
+  
+  <a href="//twitter.com/share" class="twitter-share-button" data-url="http://zielona-gora-jug.github.io/blog/2026/12/28/spotkanie-number-83-kolektor-opentelemetry-oraz-event-driven-w-praktyce/" data-via="" data-counturl="http://zielona-gora-jug.github.io/blog/2026/12/28/spotkanie-number-83-kolektor-opentelemetry-oraz-event-driven-w-praktyce/" >Tweet</a>
+  
+  
+  
+</div>
+
+    
+    <p class="meta">
+      
+        <a class="basic-alignment left" href="/blog/2026/04/26/spotkanie-number-82-agenty-i-event-storming/" title="Previous Post: Spotkanie #82 - Agenty i Event Storming">&laquo; Spotkanie #82 - Agenty i Event Storming</a>
+      
+      
+        <a class="basic-alignment right" href="/blog/2026/12/28/spotkanie-number-84-nie-chodzi-o-kod-oraz-langfuse/" title="Next Post: Spotkanie #84 - Nie chodzi o kod oraz Langfuse">Spotkanie #84 - Nie chodzi o kod oraz Langfuse &raquo;</a>
+      
+    </p>
+  </footer>
+</article>
+
+  <section>
+    <h1>Komentarze</h1>
+    <div id="disqus_thread" aria-live="polite"><noscript>Please enable JavaScript to view the <a href="http://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
+</div>
+  </section>
+
+</div>
+
+<aside class="sidebar">
+  
+    
+  
+</aside>
+
+
+    </div>
+  </div>
+  <footer role="contentinfo"><p>
+  Copyright &copy; 2026 - Zielona Góra JUG -
+  <span class="credit">Powered by <a href="http://octopress.org">Octopress</a></span>
+</p>
+
+</footer>
+  
+
+<script type="text/javascript">
+      var disqus_shortname = 'zgjug';
+      
+        
+        // var disqus_developer = 1;
+        var disqus_identifier = 'http://zielona-gora-jug.github.io/blog/2026/12/28/spotkanie-number-83-kolektor-opentelemetry-oraz-event-driven-w-praktyce/';
+        var disqus_url = 'http://zielona-gora-jug.github.io/blog/2026/12/28/spotkanie-number-83-kolektor-opentelemetry-oraz-event-driven-w-praktyce/';
+        var disqus_script = 'embed.js';
+      
+    (function () {
+      var dsq = document.createElement('script'); dsq.type = 'text/javascript'; dsq.async = true;
+      dsq.src = '//' + disqus_shortname + '.disqus.com/' + disqus_script;
+      (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(dsq);
+    }());
+</script>
+
+
+
+
+
+
+
+  <script type="text/javascript">
+    (function(){
+      var twitterWidgets = document.createElement('script');
+      twitterWidgets.type = 'text/javascript';
+      twitterWidgets.async = true;
+      twitterWidgets.src = '//platform.twitter.com/widgets.js';
+      document.getElementsByTagName('head')[0].appendChild(twitterWidgets);
+    })();
+  </script>
+
+
+
+
+
+</body>
+</html>
